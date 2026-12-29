@@ -1,0 +1,164 @@
+{
+  "name": "Kristine Namhee Kwon",
+  "nameAlt": "Namhee Kwon · 권남희",
+  "position": "PhD Candidate in Health Policy",
+  "affiliation": "George Washington University",
+  "department": "Department of Health Policy and Management, Milken Institute School of Public Health",
+  "photo": "assets/img/profile.jpg",
+  "photoAlt": "Portrait of Kristine Kwon",
+  "cv": "assets/cv/Kristine_Kwon_CV.pdf",
+  "cvUpdated": "November 2026",
+  "emails": {
+    "primary": "kristine.kwon@gwu.edu",
+    "personal": "kristine.nhkwon@gmail.com"
+  },
+  "links": [
+    {
+      "id": "scholar",
+      "label": "Google Scholar",
+      "url": "https://scholar.google.com/citations?user=36ZgGZoAAAAJ&hl=en"
+    },
+    {
+      "id": "orcid",
+      "label": "ORCID",
+      "url": "https://orcid.org/0000-0002-3419-999X"
+    },
+    {
+      "id": "linkedin",
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/kristinenhkwon"
+    },
+    {
+      "id": "researchgate",
+      "label": "ResearchGate",
+      "url": "https://www.researchgate.net/profile/Kristine-Kwon-2"
+    },
+    {
+      "id": "github",
+      "label": "GitHub",
+      "url": ""
+    }
+  ],
+  "authorAliases": [
+    "Kwon, Kristine Namhee",
+    "Kwon, Namhee",
+    "Kwon, Kristine",
+    "권남희"
+  ],
+  "nav": [
+    {
+      "label": "Home",
+      "href": "index.html",
+      "enabled": true
+    },
+    {
+      "label": "Publications",
+      "href": "publications.html",
+      "enabled": true
+    },
+    {
+      "label": "Teaching",
+      "href": "teaching.html",
+      "enabled": true
+    },
+    {
+      "label": "CV",
+      "href": "cv.html",
+      "enabled": true
+    },
+    {
+      "label": "Contact",
+      "href": "contact.html",
+      "enabled": true
+    }
+  ],
+  "home": {
+    "heroTitle": "Welcome!",
+    "heroLinks": [
+      "scholar",
+      "linkedin",
+      "researchgate",
+      "email"
+    ],
+    "showNetwork": true,
+    "networkTitle": "What I Research",
+    "researchPills": [
+      "Health economics",
+      "Health policy",
+      "Mental health care",
+      "Safety net"
+    ],
+    "showSelectedPublications": true,
+    "showAbout": false,
+    "showNews": false,
+    "newsCount": 6
+  },
+  "publicationTypes": [
+    {
+      "id": "peer-reviewed",
+      "label": "Peer-reviewed"
+    },
+    {
+      "id": "policy-brief",
+      "label": "Policy Briefs"
+    },
+    {
+      "id": "data-note",
+      "label": "Data Notes"
+    },
+    {
+      "id": "presentation",
+      "label": "Presentations"
+    }
+  ],
+  "cvPage": {
+    "publishPdfAsIs": true,
+    "showDetails": false,
+    "showPdfViewer": true
+  },
+  "contactPage": {
+    "showProfiles": false,
+    "showAffiliation": false
+  },
+  "footer": {
+    "showLinks": false,
+    "lastUpdated": "December 2026"
+  },
+  "contactForm": {
+    "enabled": true,
+    "provider": "mailto",
+    "endpoint": "",
+    "to": "kristine.kwon@gwu.edu"
+  },
+  "topics": [
+    {
+      "id": "cost",
+      "label": "Health Care Cost & Financing",
+      "short": "Cost & Financing"
+    },
+    {
+      "id": "access",
+      "label": "Access to Care & Coverage",
+      "short": "Access & Coverage"
+    },
+    {
+      "id": "mental",
+      "label": "Mental & Behavioral Health",
+      "short": "Mental Health"
+    },
+    {
+      "id": "safetynet",
+      "label": "Safety Net & Community Health Centers",
+      "short": "Safety Net"
+    },
+    {
+      "id": "equity",
+      "label": "Population Health & Equity",
+      "short": "Equity"
+    }
+  ],
+  "address": {
+    "show": false,
+    "lines": []
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "intro": "",
+  "courses": [
+    { "code": "PubH 6310", "title": "Statistical Analysis in Health Policy", "role": "Teaching Assistant", "instructor": "Dr. Eric Luo",     "term": "Fall 2026",   "institution": "George Washington University, Milken Institute School of Public Health" },
+    { "code": "PubH 6310", "title": "Statistical Analysis in Health Policy", "role": "Teaching Assistant", "instructor": "Dr. Joshua Manix",  "term": "Spring 2026", "institution": "George Washington University, Milken Institute School of Public Health" },
+    { "code": "PubH 6340", "title": "Health Economics and Finance",          "role": "Teaching Assistant", "instructor": "Dr. Salama Freed",  "term": "Summer 2024", "institution": "George Washington University, Milken Institute School of Public Health" },
+    { "code": "",          "title": "Seminar on Health Economics",           "role": "Teaching Assistant", "instructor": "Dr. Wankyo Chung",  "term": "Spring 2022", "institution": "Seoul National University, Graduate School of Public Health" },
+    { "code": "",          "title": "Machine Learning to Healthcare Policy", "role": "Teaching Assistant", "instructor": "Dr. Wankyo Chung",  "term": "Spring 2022", "institution": "Seoul National University, Graduate School of Public Health" },
+    { "code": "",          "title": "Evidence-based Health Policy",          "role": "Teaching Assistant", "instructor": "Dr. Wankyo Chung",  "term": "Fall 2021",   "institution": "Seoul National University, Graduate School of Public Health" },
+    { "code": "",          "title": "Econometrics I",                        "role": "Teaching Assistant", "instructor": "Dr. Wankyo Chung",  "term": "Fall 2021",   "institution": "Seoul National University, Graduate School of Public Health" }
+  ],
+  "workshops": [],
+  "resources": []
+}

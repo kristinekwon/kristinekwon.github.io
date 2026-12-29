@@ -1,0 +1,58 @@
+/* ==========================================================================
+   THEME — the ONE place to change colors, fonts, and spacing.
+   Every other style reads these variables.
+   ========================================================================== */
+:root {
+  /* Brand colors */
+  --color-primary: #162D50;      /* navy: headings, header, name */
+  --color-accent: #4275C2;       /* blue: links, buttons, highlights */
+  --color-bg: #F5F7FA;           /* page background */
+
+  /* Derived neutrals */
+  --color-surface: #FFFFFF;      /* cards */
+  --color-text: #1F2A37;         /* body text */
+  --color-pub-meta: #66727F;    /* Publications page: authors + journal (slightly lighter than muted, still AA) */
+  --color-muted: #5B6878;        /* secondary text (AA contrast on bg) */
+  --color-border: #E1E6EE;
+  --color-accent-soft: #E8EFFA;  /* chip / hover backgrounds */
+  --color-accent-strong: #2F5DA3;/* link hover */
+
+  /* Research topic colors (network, tags, filters).
+     IDs must match "topics" in data/site.json */
+  --topic-cost: #4275C2;
+  --topic-access: #2E9A8B;
+  --topic-mental: #8467B8;
+  --topic-safetynet: #C98235;
+  --topic-equity: #C25A78;
+
+  /* Typography */
+  --font-sans: "Source Sans 3", system-ui, -apple-system, "Segoe UI", "Helvetica Neue", Arial, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  --font-display: "Newsreader", Georgia, "Times New Roman", serif;
+  --root-size: 93.75%;   /* overall text size: 100% = 16px, 93.75% = 15px. Lower = smaller everywhere */
+  --fs-base: 1rem;
+  --lh-base: 1.65;
+
+  /* Layout */
+  --maxw: 880px;         /* overall content width (narrower = more whitespace) */
+  --maxw-text: 720px;
+  --radius: 10px;
+  --space-1: .5rem;
+  --space-2: 1rem;
+  --space-3: 1.5rem;
+  --space-4: 2.5rem;
+  --space-5: 4rem;
+  --shadow: 0 1px 2px rgba(22, 45, 80, .05), 0 4px 16px rgba(22, 45, 80, .04);
+}
+
+/* Home "Research Area" graph */
+:root {
+  --net-keyword: #4275C2;   /* keyword circles (size = number of papers) */
+  --net-paper: #162D50;     /* publication dots */
+  --net-link: #C9D3E2;      /* lines */
+
+  /* Keyword pills under "A Look at My Research" (in order; text color per pill) */
+  --pill-1: #123458; --pill-1-text: #FFFFFF;
+  --pill-2: #4E8D9C; --pill-2-text: #FFFFFF;
+  --pill-3: #85C79A; --pill-3-text: #123458;
+  --pill-4: #EDF7BD; --pill-4-text: #123458;
+}
